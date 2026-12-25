@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE MIND CODE | Unlock Your Mind</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+  background:#050505;
+  color:#eee9dc;
+  font-family:Manrope,sans-serif;
+  line-height:1.7;
+}
+
+:root{
+  --gold:#d4af37;
+  --light:#f6e27a;
+  --muted:#aaa;
+}
+
+nav{
+  max-width:1100px;
+  margin:auto;
+  padding:22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-family:'Cormorant Garamond',serif;
+  font-size:27px;
+  font-weight:bold;
+  color:var(--gold);
+  letter-spacing:3px;
+}
+
+nav div{
+  display:flex;
+  gap:20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+.hero{
+  max-width:1100px;
+  margin:auto;
+  padding:65px 22px;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:50px;
+  align-items:center;
+}
+
+h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(45px,7vw,78px);
+  line-height:1.05;
+  background:linear-gradient(90deg,#fff3b0,#d4af37,#fff);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+p{
+  color:var(--muted);
+  margin:17px 0;
+}
+
+.cover{
+  width:290px;
+  height:410px;
+  max-width:100%;
+  margin:auto;
+  background:
+    radial-gradient(circle at 50% 35%,#253c4c,#080b12 65%);
+  border:1px solid #d4af37;
+  box-shadow:0 0 50px #d4af3740;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:25px;
+  position:relative;
+}
+
+.cover:before{
+  content:"";
+  position:absolute;
+  inset:10px;
+  border:1px solid #d4af3770;
+}
+
+.cover small{
+  color:#d4af37;
+  letter-spacing:5px;
+}
+
+.cover h2{
+  font-family:'Cormorant Garamond',serif;
+  font-size:42px;
+  line-height:1;
+  margin:30px 0;
+  color:#f6e27a;
+}
+
+.cover span{
+  color:white;
+  font-size:12px;
+  letter-spacing:2px;
+}
+
+.price{
+  font-size:48px;
+  font-weight:800;
+  color:var(--light);
+  margin:15px 0;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 32px;
+  border-radius:40px;
+  background:linear-gradient(100deg,#b38b2b,#f6e27a);
+  color:#000;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+  border:0;
+  cursor:pointer;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 0 25px #d4af3780;
+}
+
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:55px 22px;
+}
+
+.section-title{
+  text-align:center;
+  font-family:'Cormorant Garamond',serif;
+  font-size:42px;
+  color:var(--gold);
+  margin-bottom:30px;
+}
+
+.topics{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.topic{
+  background:#111;
+  border:1px solid #d4af3730;
+  border-radius:12px;
+  padding:20px;
+  transition:.3s;
+}
+
+.topic:hover{
+  border-color:var(--gold);
+  transform:translateY(-4px);
+}
+
+.topic span{
+  color:var(--gold);
+  font-size:23px;
+}
+
+.topic h3{
+  font-size:16px;
+  margin-top:8px;
+}
+
+.panel{
+  text-align:center;
+  background:radial-gradient(circle at top,#14283a,#050505 70%);
+  border:1px solid #d4af3750;
+  border-radius:20px;
+  padding:40px 20px;
+  margin:30px auto;
+}
+
+.qr{
+  display:block;
+  width:230px;
+  max-width:100%;
+  height:auto;
+  margin:25px auto;
+  background:white;
+  padding:10px;
+  border-radius:10px;
+}
+
+footer{
+  text-align:center;
+  padding:35px 15px;
+  border-top:1px solid #d4af3730;
+  color:#888;
+}
+
+@media(max-width:760px){
+  .hero{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .topics{
+    grid-template-columns:1fr 1fr;
+  }
+
+  nav div{
+    gap:12px;
+    font-size:13px;
+  }
+}
+
+@media(max-width:420px){
+  .topics{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#" class="logo">THE MIND CODE</a>
+  <div>
+    <a href="#inside">Inside</a>
+    <a href="#pay">Payment</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+  <div>
+    <h1>Unlock the Power of Your Mind</h1>
+
+    <p>
+      A practical psychology eBook in Hindi.
+      Notice your automatic thoughts, focus on what
+      you can control in the Stoic spirit, and build
+      focus and resilience through small daily exercises.
+    </p>
+
+    <p>
+      Digital PDF, 20 chapters and a 30-day practice plan.
+    </p>
+
+    <div class="price">₹39</div>
+
+    <a href="#pay" class="btn">BUY NOW</a>
+  </div>
+
+  <div class="cover">
+    <small>THE POWER OF THINKING</small>
+    <h2>THE<br>MIND<br>CODE</h2>
+    <span>UNLOCK YOUR INNER POTENTIAL</span>
+  </div>
+
+</div>
+
+<!-- BOOK TOPICS -->
+
+<section id="inside">
+
+  <h2 class="section-title">Inside the Book</h2>
+
+  <div class="topics">
+
+    <div class="topic">
+      <span>01</span>
+      <h3>Directing Your Thoughts</h3>
+    </div>
+
+    <div class="topic">
+      <span>02</span>
+      <h3>Handling Negative Thinking</h3>
+    </div>
+
+    <div class="topic">
+      <span>03</span>
+      <h3>Making Better Decisions</h3>
+    </div>
+
+    <div class="topic">
+      <span>04</span>
+      <h3>Body Language</h3>
+    </div>
+
+    <div class="topic">
+      <span>05</span>
+      <h3>Confidence and Self-Respect</h3>
+    </div>
+
+    <div class="topic">
+      <span>06</span>
+      <h3>Habits and Discipline</h3>
+    </div>
+
+    <div class="topic">
+      <span>07</span>
+      <h3>Focus Training</h3>
+    </div>
+
+    <div class="topic">
+      <span>08</span>
+      <h3>Managing Emotions</h3>
+    </div>
+
+    <div class="topic">
+      <span>09</span>
+      <h3>Listening and Conversation</h3>
+    </div>
+
+    <div class="topic">
+      <span>10</span>
+      <h3>Staying Calm Under Stress</h3>
+    </div>
+
+    <div class="topic">
+      <span>11</span>
+      <h3>Memory and Learning</h3>
+    </div>
+
+    <div class="topic">
+      <span>12</span>
+      <h3>A 30-Day Mind Upgrade</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- PAYMENT -->
+
+<section id="pay">
+
+  <div class="panel">
+
+    <h2 class="section-title">Get Your Book</h2>
+
+    <p>THE MIND CODE – Digital eBook</p>
+
+    <div class="price">₹39</div>
+
+    <h3>SCAN & PAY ₹39</h3>
+
+    <img
+      class="qr"
+      id="qrImage"
+      alt="UPI payment QR code"
+    >
+
+    <br>
+
+    <a
+      class="btn"
+      id="payButton"
+      href="upi://pay?pa=kishor0011@ybl&pn=THE%20MIND%20CODE&am=39.00&cu=INR&tn=THE%20MIND%20CODE%20eBook"
+    >
+      PAY ₹39 NOW
+    </a>
+
+    <p>
+      After paying, send your UTR (transaction) number
+      to the person who shared this link.
+      Your PDF is sent after the payment is checked.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="logo">THE MIND CODE</div>
+
+  <p>Unlock Your Inner Potential.</p>
+
+  Copyright © 2026 THE MIND CODE.
+</footer>
+
+<script>
+const upi =
+"upi://pay?pa=kishor0011@ybl&pn=THE%20MIND%20CODE&am=39.00&cu=INR&tn=THE%20MIND%20CODE%20eBook";
+
+document.getElementById("qrImage").src =
+"https://api.qrserver.com/v1/create-qr-code/?size=300x300&data="
++ encodeURIComponent(upi);
+</script>
+
+</body>
+</html>
